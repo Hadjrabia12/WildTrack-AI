@@ -7,4 +7,22 @@ Système AIoT de détection de la faune et de prévention des collisions routiè
 - `data/` : mesures capteurs simulées sous Wokwi (`capteurs_station01.json`) et événements fusionnés avec YOLO (`events_fusion.jsonl`)
 - `models/` : YOLO11n, YOLO11s, YOLO11n ONNX, YOLO11n INT8
 - `firmware/` : code ESP32 et modèle de risque
-- `docs/` : rapport
+
+
+## Jeu de données
+Animal Detection v3 (Roboflow, licence Public Domain), 12 classes, 7 192 images.
+- Source d'origine : https://universe.roboflow.com/project-qnjnj/animal-detection-voyky/dataset/3
+- (Google Drive) : https://drive.google.com/drive/folders/1RdO1Zy5uKYGdOC2f7k8rehFmNeyQb5aF
+
+
+Test propre de 636 images (87 doublons avec train et valid retirés).
+
+## Résultats 
+
+| Modèle | Taille | mAP50 | Inférence CPU |
+|---|---|---|---|
+| YOLO11n PyTorch | 5.25 Mo | 0.722 | 130.9 ms |
+| YOLO11s PyTorch | 18.3 Mo | 0.757 | 347.5 ms |
+| YOLO11n ONNX | 10.18 Mo | 0.734 | 95.4 ms |
+| YOLO11n INT8 | 3.07 Mo | 0.698 | 187.4 ms |
+
