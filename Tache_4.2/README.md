@@ -34,6 +34,13 @@ La connexion au broker privé utilise une authentification par identifiant et mo
 - `passerelle.py` : passerelle MQTT.
 - `api.py` : interface HTTP/REST avec Flask.
 - `requirements.txt` : dépendances Python.
+## 9. Simulation Wokwi
+
+La simulation ESP32 utilisée pour tester l'envoi des données des capteurs par MQTT est disponible ici :
+
+**Lien Wokwi :** 
+[https://wokwi.com/projects/482752254615908353]
+[https://wokwi.com/projects/482741926127355905]
 
 ## 8. Résultat
 Les tests réalisés ont permis de vérifier la réception des messages MQTT, leur transfert vers le broker privé et la consultation des données à travers l'API Flask.
