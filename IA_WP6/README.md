@@ -12,7 +12,8 @@ Système AIoT de détection de la faune et de prévention des collisions routiè
 ## Jeu de données
 Animal Detection v3 (Roboflow, licence Public Domain), 12 classes, 7 192 images.
 - Source d'origine : https://universe.roboflow.com/project-qnjnj/animal-detection-voyky/dataset/3
- (Google Drive) : https://drive.google.com/drive/folders/1RdO1Zy5uKYGdOC2f7k8rehFmNeyQb5aF
+- (Google Drive) : https://drive.google.com/drive/folders/1RdO1Zy5uKYGdOC2f7k8rehFmNeyQb5aF
+
 
 Test propre de 636 images (87 doublons avec train et valid retirés).
 
