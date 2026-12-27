@@ -14,8 +14,10 @@ Animal Detection v3 (Roboflow, licence Public Domain), 12 classes, 7 192 images.
 - Source d'origine : https://universe.roboflow.com/project-qnjnj/animal-detection-voyky/dataset/3
 - (Google Drive) : https://drive.google.com/drive/folders/1RdO1Zy5uKYGdOC2f7k8rehFmNeyQb5aF
 
+## Simulation (Wokwi)
+- Acquisition des capteurs (PIR, LDR, HC-SR04), tâche 3.1 : https://wokwi.com/projects/481679647396406273
+- Modèle de risque TinyML sur l'ESP32 (Edge), déploiement : https://wokwi.com/projects/483779573270065153
 
-Test propre de 636 images (87 doublons avec train et valid retirés).
 
 ## Résultats 
 
