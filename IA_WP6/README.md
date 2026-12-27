@@ -16,7 +16,8 @@ Animal Detection v3 (Roboflow, licence Public Domain), 12 classes, 7 192 images.
 
 Test propre de 636 images (87 doublons avec train et valid retirés).
 
-## Résultats (test propre, 636 images)
+## Résultats 
+
 | Modèle | Taille | mAP50 | Inférence CPU |
 |---|---|---|---|
 | YOLO11n PyTorch | 5.25 Mo | 0.722 | 130.9 ms |
