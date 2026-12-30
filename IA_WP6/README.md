@@ -16,6 +16,7 @@ Animal Detection v3 (Roboflow, licence Public Domain), 12 classes, 7 192 images.
 
 ## Simulation (Wokwi)
 - Acquisition des capteurs (PIR, LDR, HC-SR04), tâche 3.1 : https://wokwi.com/projects/481679647396406273
+- Version adaptée d'acquisition des capteurspour (tâche 3.1) pour les tests d’intégration et de déploiement IA : https://wokwi.com/projects/484497803313522689
 - Modèle de risque TinyML sur l'ESP32 (Edge), déploiement : https://wokwi.com/projects/483779573270065153
 
 
